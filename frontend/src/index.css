@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(57,255,139,0.06), transparent),
+    radial-gradient(900px 500px at 0% 100%, rgba(59,214,255,0.05), transparent),
+    #070a0f;
+  color: #d7e2ee;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #1b2735; border-radius: 6px; }
+.scanline::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: repeating-linear-gradient(
+    to bottom, rgba(57,255,139,0.03) 0px, rgba(57,255,139,0.03) 1px,
+    transparent 1px, transparent 3px);
+  pointer-events: none;
+}

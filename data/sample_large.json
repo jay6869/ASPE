@@ -1,0 +1,12 @@
+{"input":"prod-payments-api.acme.com","host":"52.10.20.30","port":443,"url":"https://prod-payments-api.acme.com","title":"ACME Payments API","status_code":200,"tech":["Nginx 1.25","OpenResty"]}
+{"input":"admin.acme.com","host":"13.107.4.5","port":443,"url":"https://admin.acme.com","title":"Admin Console Login","status_code":401,"tech":["Nginx","Grafana"]}
+{"input":"vpn.acme.com","host":"203.94.1.1","port":443,"url":"https://vpn.acme.com","title":"VPN Gateway","status_code":200,"tech":["OpenVPN"]}
+{"input":"internal-vault.acme.com","host":"10.0.50.7","port":8200,"url":"https://internal-vault.acme.com:8200","title":"Vault","status_code":200,"tech":["HashiCorp Vault"]}
+{"input":"gitlab.acme.com","host":"34.120.5.9","port":443,"url":"https://gitlab.acme.com","title":"GitLab","status_code":200,"tech":["GitLab","Nginx","Ruby on Rails"]}
+{"input":"db-prod.acme.com","host":"10.0.60.4","port":5432,"url":"https://db-prod.acme.com","title":"","status_code":0,"tech":["PostgreSQL"]}
+{"input":"jenkins.acme.com","host":"34.120.8.1","port":8080,"url":"http://jenkins.acme.com:8080","title":"Dashboard [Jenkins]","status_code":200,"tech":["Jenkins","Jetty"]}
+{"input":"legacy-ftp.acme.com","host":"198.51.100.9","port":21,"url":"http://legacy-ftp.acme.com","title":"","status_code":0,"tech":["vsftpd 2.0.8","OpenSSH 5.3","Telnet"]}
+{"input":"dev-blog.acme.com","host":"104.21.5.6","port":80,"url":"http://dev-blog.acme.com","title":"My Dev Blog","status_code":200,"tech":["WordPress 6.2","PHP","Apache 2.2"]}
+{"input":"staging.acme.com","host":"185.10.1.2","port":80,"url":"http://staging.acme.com","title":"Staging Environment","status_code":200,"tech":["Nginx","React"]}
+{"input":"test-api.acme.com","host":"185.10.1.3","port":8080,"url":"http://test-api.acme.com:8080","title":"Test API Sandbox","status_code":200,"tech":["Express","Node.js"]}
+{"input":"qa-portal.acme.com","host":"185.10.1.4","port":80,"url":"http://qa-portal.acme.com","title":"QA Portal","status_code":200,"tech":["Apache","PHP"]}
